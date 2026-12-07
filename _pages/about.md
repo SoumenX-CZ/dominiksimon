@@ -11,8 +11,8 @@ Jsem student **Matematicko-fyzikální fakulty Univerzity Karlovy** v Praze. Stu
 # Výuka
 
 <div style="border-radius: 8px; padding: 16px 16px 16px 0; margin: 12px 0;">
-  <a href="/2026-pripravne-kurzy"><h2 class="archive__item-title" style="margin: 0;">Přípravné kurzy z matematiky na příjímací zkoušky</h2></a>
-  <p style="margin: 8px 0;">2026 | Odkaz na kurz: https://poznamky-po-lopate.netlify.app/</p>
+  <a href="/2027-pripravne-kurzy"><h2 class="archive__item-title" style="margin: 0;">Přípravné kurzy z matematiky na příjímací zkoušky</h2></a>
+  <p style="margin: 8px 0;">2027 | Odkaz na kurz: https://poznamky-po-lopate.netlify.app/</p>
 </div>
 
 # Projekty
