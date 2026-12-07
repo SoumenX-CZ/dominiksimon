@@ -8,8 +8,8 @@ date: 2027-02-05
 location: "Komunitní centrum Habry"
 ---
 
-**Odkaz na kurz:** [https://poznamky-po-lopate.netlify.app/](https://poznamky-po-lopate.netlify.app/)
-**Název kurzu:** Přípravné kurzy na přijímací zkoušky z matematiky pro deváťáky
+**Odkaz na kurz:** [https://poznamky-po-lopate.netlify.app/](https://poznamky-po-lopate.netlify.app/) \
+**Název kurzu:** Přípravné kurzy na přijímací zkoušky z matematiky pro deváťáky \
 **Cena:** Účast je zdarma
 
 ## Termíny
